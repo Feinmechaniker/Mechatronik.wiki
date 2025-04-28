@@ -1,5 +1,5 @@
 ## Modellbildung Mechatronischer Systeme
 
-### Einzelsysteme
+### Teilsysteme
 
 ### Kopplung von Systemen
